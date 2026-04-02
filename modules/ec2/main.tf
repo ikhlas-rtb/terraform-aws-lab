@@ -26,7 +26,7 @@ resource "aws_instance" "web" {
         header p { color: #94a3b8; font-size: 1rem; }
         .badge { display: inline-block; background: #166534; color: #86efac; padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; margin-top: 10px; }
         .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 40px; }
         .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 24px; }
         .card h3 { color: #60a5fa; margin-bottom: 16px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
         .resource { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #334155; font-size: 0.875rem; }
